@@ -1,0 +1,14 @@
+C:\Users\alija\source\repos\CA\CA.Domain\bin\Debug\net7.0\CA.Domain.deps.json
+C:\Users\alija\source\repos\CA\CA.Domain\bin\Debug\net7.0\CA.Domain.runtimeconfig.json
+C:\Users\alija\source\repos\CA\CA.Domain\bin\Debug\net7.0\CA.Domain.dll
+C:\Users\alija\source\repos\CA\CA.Domain\bin\Debug\net7.0\CA.Domain.pdb
+C:\Users\alija\source\repos\CA\CA.Domain\obj\Debug\net7.0\CA.Domain.csproj.AssemblyReference.cache
+C:\Users\alija\source\repos\CA\CA.Domain\obj\Debug\net7.0\CA.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alija\source\repos\CA\CA.Domain\obj\Debug\net7.0\CA.Domain.AssemblyInfoInputs.cache
+C:\Users\alija\source\repos\CA\CA.Domain\obj\Debug\net7.0\CA.Domain.AssemblyInfo.cs
+C:\Users\alija\source\repos\CA\CA.Domain\obj\Debug\net7.0\CA.Domain.csproj.CoreCompileInputs.cache
+C:\Users\alija\source\repos\CA\CA.Domain\obj\Debug\net7.0\CA.Domain.dll
+C:\Users\alija\source\repos\CA\CA.Domain\obj\Debug\net7.0\refint\CA.Domain.dll
+C:\Users\alija\source\repos\CA\CA.Domain\obj\Debug\net7.0\CA.Domain.pdb
+C:\Users\alija\source\repos\CA\CA.Domain\obj\Debug\net7.0\CA.Domain.genruntimeconfig.cache
+C:\Users\alija\source\repos\CA\CA.Domain\obj\Debug\net7.0\ref\CA.Domain.dll

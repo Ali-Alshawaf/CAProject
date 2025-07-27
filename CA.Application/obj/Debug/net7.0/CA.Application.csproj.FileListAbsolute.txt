@@ -1,0 +1,17 @@
+C:\Users\alija\source\repos\CA\CA.Application\bin\Debug\net7.0\CA.Application.deps.json
+C:\Users\alija\source\repos\CA\CA.Application\bin\Debug\net7.0\CA.Application.runtimeconfig.json
+C:\Users\alija\source\repos\CA\CA.Application\bin\Debug\net7.0\CA.Application.dll
+C:\Users\alija\source\repos\CA\CA.Application\bin\Debug\net7.0\CA.Application.pdb
+C:\Users\alija\source\repos\CA\CA.Application\bin\Debug\net7.0\CA.Domain.dll
+C:\Users\alija\source\repos\CA\CA.Application\bin\Debug\net7.0\CA.Domain.pdb
+C:\Users\alija\source\repos\CA\CA.Application\obj\Debug\net7.0\CA.Application.csproj.AssemblyReference.cache
+C:\Users\alija\source\repos\CA\CA.Application\obj\Debug\net7.0\CA.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alija\source\repos\CA\CA.Application\obj\Debug\net7.0\CA.Application.AssemblyInfoInputs.cache
+C:\Users\alija\source\repos\CA\CA.Application\obj\Debug\net7.0\CA.Application.AssemblyInfo.cs
+C:\Users\alija\source\repos\CA\CA.Application\obj\Debug\net7.0\CA.Application.csproj.CoreCompileInputs.cache
+C:\Users\alija\source\repos\CA\CA.Application\obj\Debug\net7.0\CA.Application.csproj.CopyComplete
+C:\Users\alija\source\repos\CA\CA.Application\obj\Debug\net7.0\CA.Application.dll
+C:\Users\alija\source\repos\CA\CA.Application\obj\Debug\net7.0\refint\CA.Application.dll
+C:\Users\alija\source\repos\CA\CA.Application\obj\Debug\net7.0\CA.Application.pdb
+C:\Users\alija\source\repos\CA\CA.Application\obj\Debug\net7.0\CA.Application.genruntimeconfig.cache
+C:\Users\alija\source\repos\CA\CA.Application\obj\Debug\net7.0\ref\CA.Application.dll
